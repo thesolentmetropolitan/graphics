@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style>@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap');</style>
+<radialGradient id="wash-tr" cx="1" cy="0" r="0.75"><stop offset="0" stop-color="#f4a340" stop-opacity="0.30"/><stop offset="0.45" stop-color="#e8507a" stop-opacity="0.14"/><stop offset="1" stop-color="#e8507a" stop-opacity="0"/></radialGradient>
+<radialGradient id="wash-bl" cx="0" cy="1" r="0.5"><stop offset="0" stop-color="#2563EB" stop-opacity="0.10"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="1080" height="1350" fill="#faf9f7"/>
+<g id="warm-wash"><rect width="1080" height="1350" fill="url(#wash-tr)"/><rect width="1080" height="1350" fill="url(#wash-bl)"/></g>
+<g id="line-heading"><rect x="60" y="70" width="434" height="92" fill="#2563EB"/><text x="90" y="134" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Sectors line</text></g>
+<g id="track" stroke="#2563EB" stroke-width="16" stroke-linecap="butt">
+<line x1="170" y1="285" x2="170" y2="345"/>
+<line x1="170" y1="345" x2="170" y2="420" stroke-dasharray="10 9"/>
+<line x1="170" y1="420" x2="170" y2="1185"/>
+<line x1="170" y1="470.0" x2="208.0" y2="470.0"/>
+<line x1="170" y1="559.4" x2="208.0" y2="559.4"/>
+<line x1="170" y1="604.1" x2="208.0" y2="604.1"/>
+<line x1="170" y1="648.8" x2="208.0" y2="648.8"/>
+<line x1="170" y1="738.1" x2="208.0" y2="738.1"/>
+<line x1="170" y1="782.8" x2="208.0" y2="782.8"/>
+<line x1="170" y1="827.5" x2="208.0" y2="827.5"/>
+<line x1="170" y1="872.2" x2="208.0" y2="872.2"/>
+<line x1="170" y1="916.9" x2="208.0" y2="916.9"/>
+<line x1="170" y1="1006.2" x2="208.0" y2="1006.2"/>
+<line x1="170" y1="1050.9" x2="208.0" y2="1050.9"/>
+<line x1="170" y1="1140.3" x2="208.0" y2="1140.3"/>
+<line x1="140" y1="1185.0" x2="200" y2="1185.0"/>
+</g>
+<text x="210" y="390" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="400" fill="#444">via Arts &amp; Culture … Logistics</text>
+<circle cx="170" cy="285" r="20" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<rect x="214" y="247" width="237" height="76" fill="#2c4f6e"/>
+<text x="236" y="301" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Sectors</text>
+<text x="228" y="481.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Manufacturing</text>
+<text x="228" y="525.9" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Maritime &amp; Marine</text>
+<circle cx="170" cy="514.7" r="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-maritime-marine">
+<line x1="570" y1="514.7" x2="588" y2="514.7" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="588" y="498.0" width="335" height="33" rx="4" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="599" y="521.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#7C3AED">Maritime &amp; Marine · Culture</text>
+</g>
+<text x="228" y="570.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Marketing &amp; Advertising</text>
+<text x="228" y="615.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Media &amp; Publishing</text>
+<text x="228" y="660.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Non-profit</text>
+<text x="228" y="704.7" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Property</text>
+<circle cx="170" cy="693.4" r="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-property">
+<line x1="396" y1="693.4" x2="414" y2="693.4" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="414" y="676.8" width="207" height="33" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="425" y="700.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#059669">Housing · Living</text>
+</g>
+<text x="228" y="749.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Public Sector</text>
+<text x="228" y="794.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Regional Development</text>
+<text x="228" y="838.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Retail</text>
+<text x="228" y="883.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Science</text>
+<text x="228" y="928.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Sport &amp; Fitness</text>
+<text x="228" y="972.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Technology</text>
+<circle cx="170" cy="961.6" r="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-technology">
+<line x1="435" y1="961.6" x2="453" y2="961.6" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="453" y="944.9" width="254" height="33" rx="4" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="464" y="968.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#7C3AED">Technology · Culture</text>
+</g>
+<text x="228" y="1017.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Tourism</text>
+<text x="228" y="1062.2" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Trades</text>
+<text x="228" y="1106.9" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Transport</text>
+<circle cx="170" cy="1095.6" r="16" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-transport">
+<line x1="416" y1="1095.6" x2="434" y2="1095.6" stroke="#1a1a1a" stroke-width="2"/>
+<rect x="434" y="1079.0" width="230" height="33" rx="4" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="445" y="1102.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700" fill="#059669">Transport · Living</text>
+</g>
+<text x="228" y="1151.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Utilities</text>
+<text x="228" y="1196.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#2c4f6e">Workspace &amp; Venues</text>
+<g id="branding"><text x="60" y="1272" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">The Solent Metropolitan</text><text x="60" y="1306" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#444">Connecting the Greater Solent · thesolentmetropolitan.com</text></g>
+</svg>

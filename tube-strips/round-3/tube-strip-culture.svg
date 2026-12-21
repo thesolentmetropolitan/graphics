@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs><style>@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap');</style>
+<radialGradient id="wash-tr" cx="1" cy="0" r="0.75"><stop offset="0" stop-color="#f4a340" stop-opacity="0.30"/><stop offset="0.45" stop-color="#e8507a" stop-opacity="0.14"/><stop offset="1" stop-color="#e8507a" stop-opacity="0"/></radialGradient>
+<radialGradient id="wash-bl" cx="0" cy="1" r="0.5"><stop offset="0" stop-color="#7C3AED" stop-opacity="0.10"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient></defs>
+<rect width="1080" height="1350" fill="#faf9f7"/>
+<g id="warm-wash"><rect width="1080" height="1350" fill="url(#wash-tr)"/><rect width="1080" height="1350" fill="url(#wash-bl)"/></g>
+<g id="line-heading"><rect x="60" y="70" width="434" height="92" fill="#7C3AED"/><text x="90" y="134" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Culture line</text></g>
+<g id="track" stroke="#7C3AED" stroke-width="16" stroke-linecap="butt"><line x1="170" y1="285" x2="170" y2="1190"/>
+<line x1="170" y1="508.6" x2="208.0" y2="508.6"/>
+<line x1="170" y1="546.4" x2="208.0" y2="546.4"/>
+<line x1="170" y1="584.3" x2="208.0" y2="584.3"/>
+<line x1="170" y1="622.1" x2="208.0" y2="622.1"/>
+<line x1="170" y1="660.0" x2="208.0" y2="660.0"/>
+<line x1="170" y1="697.9" x2="208.0" y2="697.9"/>
+<line x1="170" y1="735.7" x2="208.0" y2="735.7"/>
+<line x1="170" y1="773.6" x2="208.0" y2="773.6"/>
+<line x1="170" y1="811.4" x2="208.0" y2="811.4"/>
+<line x1="170" y1="849.3" x2="208.0" y2="849.3"/>
+<line x1="170" y1="887.1" x2="208.0" y2="887.1"/>
+<line x1="170" y1="925.0" x2="208.0" y2="925.0"/>
+<line x1="170" y1="962.9" x2="208.0" y2="962.9"/>
+<line x1="170" y1="1000.7" x2="208.0" y2="1000.7"/>
+<line x1="170" y1="1038.6" x2="208.0" y2="1038.6"/>
+<line x1="170" y1="1076.4" x2="208.0" y2="1076.4"/>
+<line x1="170" y1="1152.1" x2="208.0" y2="1152.1"/>
+<line x1="140" y1="1190.0" x2="200" y2="1190.0"/>
+</g>
+<circle cx="170" cy="285" r="20" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<rect x="214" y="247" width="237" height="76" fill="#2c4f6e"/>
+<text x="236" y="301" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Culture</text>
+<text x="228" y="404.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Art &amp; Design</text>
+<circle cx="170" cy="395.0" r="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-art-design">
+<rect x="444.3" y="378.5" width="242.4" height="33.0" fill="#ffffff" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="443.0" y="377.2" width="88.7" height="35.5" fill="#2563EB"/>
+<text x="488.0" y="401.1" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Sectors</text>
+<text x="543.7" y="401.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#2563EB">Arts &amp; Culture</text>
+</g>
+<text x="228" y="442.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Community</text>
+<circle cx="170" cy="432.9" r="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-community">
+<rect x="395.2" y="416.4" width="186.2" height="33.0" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="393.9" y="415.1" width="79.3" height="35.5" fill="#059669"/>
+<text x="434.2" y="439.0" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Living</text>
+<text x="485.3" y="439.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#059669">Community</text>
+</g>
+<text x="228" y="480.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Dance</text>
+<circle cx="170" cy="470.7" r="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-dance">
+<rect x="329.8" y="454.2" width="186.2" height="33.0" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<rect x="328.5" y="453.0" width="79.3" height="35.5" fill="#059669"/>
+<text x="368.8" y="476.8" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Living</text>
+<text x="419.9" y="476.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#059669">Wellbeing</text>
+</g>
+<text x="228" y="518.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Faith</text>
+<text x="228" y="556.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Food &amp; Drink</text>
+<text x="228" y="593.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Games</text>
+<text x="228" y="631.7" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Heritage &amp; History</text>
+<text x="228" y="669.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Identity &amp; Belonging</text>
+<text x="228" y="707.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Language</text>
+<text x="228" y="745.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Maritime &amp; Marine</text>
+<text x="228" y="783.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Music</text>
+<text x="228" y="821.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Active &amp; Outdoor</text>
+<text x="228" y="858.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Photography</text>
+<text x="228" y="896.7" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Radio &amp; Podcast</text>
+<text x="228" y="934.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Science &amp; Nature</text>
+<text x="228" y="972.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Screen</text>
+<text x="228" y="1010.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Sport</text>
+<text x="228" y="1048.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Stage</text>
+<text x="228" y="1086.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Style</text>
+<text x="228" y="1123.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Technology</text>
+<circle cx="170" cy="1114.3" r="14" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-technology">
+<rect x="411.5" y="1097.8" width="205.0" height="33.0" fill="#ffffff" stroke="#2563EB" stroke-width="2.5"/>
+<rect x="410.3" y="1096.5" width="88.7" height="35.5" fill="#2563EB"/>
+<text x="455.3" y="1120.4" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Sectors</text>
+<text x="511.0" y="1120.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#2563EB">Technology</text>
+</g>
+<text x="228" y="1161.7" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Writing</text>
+<text x="228" y="1199.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="27" font-weight="700" fill="#2c4f6e">Volunteering</text>
+<g id="branding"><text x="60" y="1272" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">The Solent Metropolitan</text><text x="60" y="1306" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="400" fill="#444">Connecting the Greater Solent · thesolentmetropolitan.com</text></g>
+</svg>

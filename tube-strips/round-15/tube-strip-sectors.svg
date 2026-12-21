@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1350" width="1200" height="1350">
+<defs><style>@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap');</style>
+<radialGradient id="wash-tr" cx="1" cy="0" r="0.75"><stop offset="0" stop-color="#f4a340" stop-opacity="0.30"/><stop offset="0.45" stop-color="#e8507a" stop-opacity="0.14"/><stop offset="1" stop-color="#e8507a" stop-opacity="0"/></radialGradient>
+<radialGradient id="wash-bl" cx="0" cy="1" r="0.5"><stop offset="0" stop-color="#2563EB" stop-opacity="0.10"/><stop offset="1" stop-color="#2563EB" stop-opacity="0"/></radialGradient></defs>
+<rect width="1200" height="1350" fill="#faf9f7"/>
+<g id="warm-wash"><rect width="1200" height="1350" fill="url(#wash-tr)"/><rect width="1200" height="1350" fill="url(#wash-bl)"/></g>
+<g id="line-heading"><rect x="425" y="60" width="350" height="92" fill="#2563EB"/><text x="600" y="124" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Sectors line</text></g>
+<g id="track" stroke="#2563EB" stroke-width="16" stroke-linecap="butt" fill="none">
+<line x1="600" y1="260" x2="600" y2="1200"/>
+<line x1="600" y1="380.6" x2="577.0" y2="380.6"/>
+<line x1="600" y1="487.5" x2="577.0" y2="487.5"/>
+<line x1="600" y1="665.6" x2="577.0" y2="665.6"/>
+<line x1="600" y1="701.2" x2="577.0" y2="701.2"/>
+<line x1="600" y1="772.5" x2="577.0" y2="772.5"/>
+<line x1="600" y1="843.8" x2="577.0" y2="843.8"/>
+<line x1="600" y1="950.6" x2="577.0" y2="950.6"/>
+<line x1="600" y1="1128.8" x2="577.0" y2="1128.8"/>
+<line x1="585" y1="1200.0" x2="615" y2="1200.0"/>
+<path id="branch-consulting" d="M600,416.2 H653.5 A28.5,28.5 0 0 1 682,444.8 V487.5"/>
+<line x1="682" y1="451.9" x2="705.0" y2="451.9"/>
+<line x1="667" y1="487.5" x2="697" y2="487.5"/>
+<path id="branch-engineering" d="M600,523.1 H653.5 A28.5,28.5 0 0 1 682,551.6 V630.0"/>
+<line x1="682" y1="558.8" x2="705.0" y2="558.8"/>
+<line x1="682" y1="594.4" x2="705.0" y2="594.4"/>
+<line x1="667" y1="630.0" x2="697" y2="630.0"/>
+<path id="branch-public-sector" d="M600,915.0 H653.5 A28.5,28.5 0 0 1 682,943.5 V1093.1"/>
+<line x1="682" y1="950.6" x2="705.0" y2="950.6"/>
+<line x1="682" y1="986.2" x2="705.0" y2="986.2"/>
+<line x1="667" y1="1093.1" x2="697" y2="1093.1"/>
+</g>
+<circle cx="600" cy="260" r="20" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<rect x="350" y="222" width="206" height="76" fill="#2c4f6e"/>
+<text x="372" y="276" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="700" fill="#ffffff">Sectors</text>
+<text x="565.0375" y="354.1" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Arts &amp; Culture</text>
+<circle cx="600" cy="345.0" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-arts-culture">
+<rect x="625.7" y="330.2" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="681.9" y="350.8" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="736.8" y="331.5" width="120.0" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="748.8" y="350.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Art &amp; Design</text>
+</g>
+<text x="557.0" y="389.7" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Business Community</text>
+<text x="565.0375" y="425.4" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Consulting</text>
+<circle cx="600" cy="416.2" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<text x="565.0375" y="461.0" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Creative</text>
+<circle cx="600" cy="451.9" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-creative">
+<rect x="218.0" y="437.1" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="274.2" y="457.6" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="329.1" y="438.3" width="120.0" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="341.1" y="457.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Art &amp; Design</text>
+</g>
+<text x="557.0" y="496.6" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Design</text>
+<text x="565.0375" y="532.2" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Engineering</text>
+<circle cx="600" cy="523.1" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<text x="565.0375" y="567.9" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Environment</text>
+<circle cx="600" cy="558.8" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-environment">
+<rect x="132.2" y="544.0" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="188.3" y="564.5" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="243.2" y="545.2" width="154.0" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="255.2" y="564.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Science &amp; Nature</text>
+</g>
+<text x="565.0375" y="603.5" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Farming</text>
+<circle cx="600" cy="594.4" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-farming">
+<rect x="141.1" y="579.6" width="101.8" height="29.6" fill="#059669"/>
+<text x="192.6" y="600.1" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Living line</text>
+<rect x="242.9" y="580.8" width="208.3" height="27.1" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="254.9" y="600.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">Countryside &amp; Rural Life</text>
+</g>
+<text x="565.0375" y="639.1" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Hospitality</text>
+<circle cx="600" cy="630.0" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-hospitality">
+<rect x="184.3" y="615.2" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="240.4" y="635.8" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="295.3" y="616.5" width="122.4" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="307.3" y="635.8" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Food &amp; Drink</text>
+</g>
+<text x="557.0" y="674.7" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Lifestyle</text>
+<text x="557.0" y="710.4" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Logistics</text>
+<g id="icon-boat" fill="#2c4f6e" transform="translate(286.1,725.4) scale(0.7648897058823528)"><path d="M2,16 H46 L40,24 H8 Z"/><rect x="10" y="8" width="26" height="8"/><rect x="15" y="3" width="15" height="5"/><g fill="#ffffff"><rect x="13" y="10" width="4" height="4"/><rect x="19.5" y="10" width="4" height="4"/><rect x="26" y="10" width="4" height="4"/></g><path d="M0,28.5 q3,-3 6,0 t6,0 t6,0 t6,0 t6,0 t6,0 t6,0 t6,0" fill="none" stroke="#2c4f6e" stroke-width="2"/></g>
+<text x="565.0375" y="746.0" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Maritime &amp; Marine</text>
+<circle cx="600" cy="736.9" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-maritime-marine">
+<rect x="625.7" y="722.1" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="681.9" y="742.6" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="736.8" y="723.3" width="164.4" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="748.8" y="742.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Maritime &amp; Marine</text>
+</g>
+<text x="557.0" y="781.6" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Marketing &amp; Advertising</text>
+<text x="565.0375" y="817.2" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Media &amp; Publishing</text>
+<circle cx="600" cy="808.1" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-media-publishing">
+<rect x="625.7" y="793.3" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="681.9" y="813.9" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="736.8" y="794.6" width="148.3" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="748.8" y="813.9" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Radio &amp; Podcast</text>
+<rect x="885.1" y="794.6" width="75.1" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="897.1" y="813.9" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Screen</text>
+</g>
+<text x="557.0" y="852.9" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Non-profit</text>
+<text x="565.0375" y="888.5" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Property</text>
+<circle cx="600" cy="879.4" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-property">
+<rect x="625.7" y="864.6" width="101.8" height="29.6" fill="#059669"/>
+<text x="677.2" y="885.1" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Living line</text>
+<rect x="727.5" y="865.8" width="85.1" height="27.1" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="739.5" y="885.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">Housing</text>
+</g>
+<text x="565.0375" y="924.1" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Public Sector</text>
+<circle cx="600" cy="915.0" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<text x="557.0" y="959.7" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Retail</text>
+<text x="565.0375" y="995.4" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Science</text>
+<circle cx="600" cy="986.2" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-science">
+<rect x="191.6" y="971.5" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="247.8" y="992.0" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="302.7" y="972.7" width="154.0" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="314.7" y="992.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Science &amp; Nature</text>
+</g>
+<text x="565.0375" y="1031.0" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Sport &amp; Fitness</text>
+<circle cx="600" cy="1021.9" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-sport-fitness">
+<rect x="32.3" y="1007.1" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="88.5" y="1027.6" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="143.4" y="1008.3" width="64.5" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="155.4" y="1027.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Sport</text>
+<rect x="207.9" y="1008.3" width="153.9" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="219.9" y="1027.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Active &amp; Outdoor</text>
+</g>
+<text x="565.0375" y="1066.6" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Technology</text>
+<circle cx="600" cy="1057.5" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-technology">
+<rect x="188.9" y="1042.7" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="245.0" y="1063.3" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="300.0" y="1044.0" width="110.5" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="312.0" y="1063.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Technology</text>
+</g>
+<text x="565.0375" y="1102.2" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Tourism</text>
+<circle cx="600" cy="1093.1" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-tourism">
+<rect x="177.0" y="1078.3" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="233.2" y="1098.9" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="288.1" y="1079.6" width="163.7" height="27.1" fill="#ffffff" stroke="#7C3AED" stroke-width="2.5"/>
+<text x="300.1" y="1098.9" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#7C3AED">Heritage &amp; History</text>
+</g>
+<text x="557.0" y="1137.9" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Trades</text>
+<text x="565.0375" y="1173.5" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Transport</text>
+<circle cx="600" cy="1164.4" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-transport">
+<rect x="625.7" y="1149.6" width="101.8" height="29.6" fill="#059669"/>
+<text x="677.2" y="1170.1" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Living line</text>
+<rect x="727.5" y="1150.8" width="96.6" height="27.1" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="739.5" y="1170.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">Transport</text>
+</g>
+<text x="557.0" y="1209.1" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Workspace &amp; Venues</text>
+<text x="725.0" y="461.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Finance</text>
+<text x="725.0" y="496.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Legal</text>
+<text x="725.0" y="567.9" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Construction</text>
+<text x="725.0" y="603.5" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Manufacturing</text>
+<text x="725.0" y="639.1" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Utilities</text>
+<text x="725.0" y="959.7" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Defence &amp; Military</text>
+<text x="725.0" y="995.4" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Democracy</text>
+<text x="716.9625" y="1031.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Education</text>
+<circle cx="682" cy="1021.9" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-education">
+<rect x="850.5" y="1007.1" width="101.8" height="29.6" fill="#059669"/>
+<text x="902.0" y="1027.6" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Living line</text>
+<rect x="952.3" y="1008.3" width="152.6" height="27.1" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="964.3" y="1027.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">Learning &amp; Skills</text>
+</g>
+<text x="716.9625" y="1066.6" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Health &amp; Care</text>
+<circle cx="682" cy="1057.5" r="15" fill="#ffffff" stroke="#1a1a1a" stroke-width="5"/>
+<g id="callout-health-care">
+<rect x="900.8" y="1042.7" width="101.8" height="29.6" fill="#059669"/>
+<text x="952.3" y="1063.3" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Living line</text>
+<rect x="1002.6" y="1044.0" width="130.1" height="27.1" fill="#ffffff" stroke="#059669" stroke-width="2.5"/>
+<text x="1014.6" y="1063.3" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#059669">Mental Health</text>
+</g>
+<text x="725.0" y="1102.2" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="700" fill="#2c4f6e">Regional Development</text>
+<g id="callout-branch-consulting">
+<rect x="723.8" y="401.5" width="111.1" height="29.6" fill="#7C3AED"/>
+<text x="779.9" y="422.0" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Culture line</text>
+<rect x="833.6" y="401.5" width="101.8" height="29.6" fill="#059669"/>
+<text x="885.1" y="422.0" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">Living line</text>
+<rect x="935.4" y="402.7" width="110.3" height="27.1" fill="#ffffff" stroke="#2c4f6e" stroke-width="2.5"/>
+<text x="947.4" y="422.0" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700" fill="#2c4f6e">All stations</text>
+</g>
+<g id="branding">
+<svg id="logo" x="60" y="1216" width="63.5" height="72" viewBox="110 45 860 975"><rect style="clip-rule:evenodd;fill:#62b924;fill-opacity:1;fill-rule:evenodd;stroke:#2c4f6e;stroke-width:0;stroke-linejoin:bevel;stroke-miterlimit:2" id="rect7-5" width="175.1972" height="249.13017" x="770.86578" y="643.2536" /><rect style="clip-rule:evenodd;fill:#ff0004;fill-opacity:1;fill-rule:evenodd;stroke:#2c4f6e;stroke-width:0;stroke-linejoin:bevel;stroke-miterlimit:2" id="rect5-0" width="179.57713" height="277.95346" x="554.52307" y="717.89075" /><rect style="clip-rule:evenodd;fill:#ffc200;fill-opacity:1;fill-rule:evenodd;stroke:#2c4f6e;stroke-width:0;stroke-linejoin:bevel;stroke-miterlimit:2" id="rect4-9" width="170.81728" height="191.15167" x="353.84457" y="760.95709" /><rect style="clip-rule:evenodd;fill:#00afff;fill-opacity:1;fill-rule:evenodd;stroke:#2c4f6e;stroke-width:0;stroke-linejoin:bevel;stroke-miterlimit:2" id="rect3-3" width="175.19722" height="188.41585" x="129.58167" y="708.73224" />
+    <g transform="matrix(0.75285473,0,0,0.80277101,36.63327,208.0692)" id="g2" style="fill:#2c4f6e;fill-opacity:1;stroke:#2c4f6e;stroke-opacity:1">
+        
+        <path d="m 338.225,451.055 c 0,7.219 -0.914,13.711 -2.743,19.476 -1.828,5.766 -4.242,10.852 -7.242,15.258 -3,4.406 -6.515,8.156 -10.547,11.25 -4.031,3.094 -8.203,5.625 -12.515,7.594 -4.313,1.969 -8.696,3.422 -13.149,4.359 -4.453,0.938 -8.648,1.407 -12.586,1.407 H 142.945 c -1.206,0 -2.363,-0.48 -3.216,-1.333 -0.853,-0.853 -1.332,-2.01 -1.332,-3.216 0,-7.07 0,-20.61 0,-27.598 0,-1.171 0.465,-2.294 1.293,-3.123 0.828,-0.828 1.951,-1.293 3.122,-1.293 23.893,0 136.631,0 136.631,0 7.032,0 12.493,-2.062 16.383,-6.187 3.891,-4.125 5.836,-9.657 5.836,-16.594 0,-3.375 -0.515,-6.469 -1.547,-9.281 -1.031,-2.813 -2.508,-5.25 -4.429,-7.313 -1.922,-2.062 -4.266,-3.656 -7.032,-4.781 -2.765,-1.125 -5.836,-1.688 -9.211,-1.688 H 195.35 c -5.907,0 -12.282,-1.054 -19.125,-3.164 -6.844,-2.109 -13.196,-5.508 -19.055,-10.195 -5.859,-4.688 -10.734,-10.828 -14.625,-18.422 -3.891,-7.594 -5.836,-16.875 -5.836,-27.844 0,-10.968 1.945,-20.226 5.836,-27.773 3.891,-7.547 8.766,-13.688 14.625,-18.422 5.859,-4.734 12.211,-8.156 19.055,-10.266 6.843,-2.109 13.218,-3.164 19.125,-3.164 h 120.959 c 1.93,0 3.494,1.564 3.494,3.494 0,7.313 0,24.091 0,30.508 0,1.414 -1.147,2.561 -2.561,2.561 -17.76,0 -121.892,0 -121.892,0 -6.938,0 -12.352,2.109 -16.243,6.328 -3.89,4.219 -5.835,9.797 -5.835,16.734 0,7.032 1.945,12.586 5.835,16.664 3.891,4.079 9.305,6.118 16.243,6.118 h 84.375 c 3.937,0.093 8.109,0.632 12.515,1.617 4.407,0.984 8.789,2.508 13.149,4.57 4.359,2.063 8.508,4.664 12.445,7.805 3.938,3.14 7.43,6.914 10.477,11.32 3.046,4.406 5.461,9.469 7.242,15.188 1.781,5.718 2.672,12.187 2.672,19.406 z" style="fill:#2c4f6e;fill-opacity:1;fill-rule:nonzero;stroke:#2c4f6e;stroke-width:28.82px;stroke-opacity:1" id="path1" />
+    </g>
+    <g transform="matrix(0.75285473,0,0,0.80277101,111.67136,114.95414)" id="g3" style="fill:#2c4f6e;stroke:#2c4f6e;stroke-opacity:1">
+        
+        <path d="M 509.247,689.999 H 342.466 c -2.625,0 -5.062,-0.468 -7.312,-1.406 -2.25,-0.937 -4.196,-2.226 -5.836,-3.867 -1.641,-1.641 -2.93,-3.586 -3.867,-5.836 -0.938,-2.25 -1.407,-4.687 -1.407,-7.312 V 490.343 h 36.563 v 163.094 h 148.64 z" style="fill:#2c4f6e;fill-rule:nonzero;stroke:#2c4f6e;stroke-width:29.88px;stroke-linejoin:round;stroke-opacity:1" id="path2" />
+    </g>
+    <g transform="matrix(0.75285473,0,0,0.80277101,68.187511,-20.2132)" id="g4" style="fill:#2c4f6e;fill-opacity:1;stroke:#2c4f6e;stroke-opacity:1">
+        
+        <path d="m 860.441,781.028 c 0,2.625 -0.492,5.063 -1.477,7.313 -0.984,2.25 -2.297,4.195 -3.937,5.836 -1.641,1.64 -3.586,2.929 -5.836,3.867 -2.25,0.937 -4.641,1.406 -7.172,1.406 -2.25,0 -4.524,-0.422 -6.82,-1.266 -2.297,-0.843 -4.336,-2.203 -6.118,-4.078 L 695.488,654.606 V 796.637 H 658.925 V 610.591 c 0,-3.75 1.055,-7.149 3.164,-10.196 2.11,-3.047 4.805,-5.32 8.086,-6.82 3.469,-1.406 7.031,-1.758 10.688,-1.055 3.656,0.703 6.796,2.414 9.421,5.133 L 823.878,737.012 V 594.981 h 36.563 z" style="fill:#2c4f6e;fill-opacity:1;fill-rule:nonzero;stroke:#2c4f6e;stroke-width:30.94px;stroke-linejoin:round;stroke-opacity:1" id="path3" />
+    </g>
+    
+<g transform="matrix(0.75285473,0,0,0.80277101,421.89304,442.15149)" id="g5" style="stroke:#2c4f6e;stroke-opacity:1;fill:#2c4f6e;fill-opacity:1">
+        
+        <path d="M 680.283,-30.734 H 599.704 V 134.359 H 563.142 V -30.734 h -80.719 v -36.563 h 197.86 z" style="fill:#2c4f6e;fill-rule:nonzero;stroke:#2c4f6e;stroke-width:36.24px;stroke-linejoin:round;stroke-opacity:1;fill-opacity:1" id="path4" />
+    </g><rect style="fill:#00afff;fill-opacity:1;stroke:#2c4f6e;stroke-width:0" id="rect3" width="175.19722" height="193.08617" x="129.4861" y="165.53136" /><rect style="fill:#ffc200;fill-opacity:1;stroke:#2c4f6e;stroke-width:0" id="rect4" width="170.81728" height="351.87744" x="346.66843" y="68.587616" /><rect style="fill:#ff0004;fill-opacity:1;stroke:#2c4f6e;stroke-width:0" id="rect5" width="179.57713" height="260.40536" x="552.52521" y="110.6206" /><rect style="fill:#62b924;fill-opacity:1;stroke:#2c4f6e;stroke-width:0" id="rect7" width="175.1972" height="114.49184" x="771.52167" y="176.00522" /></svg>
+<g id="wordmark" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="25" font-weight="700" fill="#2c4f6e">
+<text x="137.5" y="1236">the</text>
+<text x="137.5" y="1260">solent</text>
+<text x="137.5" y="1284">metropolitan</text>
+</g>
+<text x="60" y="1326" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="400" fill="#444">The broader perspective, for a distinct region.</text>
+<text x="1140" y="1326" text-anchor="end" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" fill="#2c4f6e">thesolentmetropolitan.com/sectors</text>
+</g>
+</svg>

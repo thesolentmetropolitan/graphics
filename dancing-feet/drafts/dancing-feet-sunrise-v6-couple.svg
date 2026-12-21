@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<defs>
+<style>@import url('https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&amp;display=swap');</style>
+<radialGradient id="night" cx="0.25" cy="0.8" r="0.9"><stop offset="0" stop-color="#1d3660"/><stop offset="1" stop-color="#0a1428"/></radialGradient>
+<linearGradient id="new-year" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f6a23c"/><stop offset="1" stop-color="#f08aa8"/></linearGradient>
+<filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.05 0"/></filter>
+<marker id="arrow-light" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#ffffff"/></marker>
+<marker id="arrow-dark" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#4c1d95"/></marker>
+<linearGradient id="turn" gradientUnits="userSpaceOnUse" x1="-70" y1="235" x2="5" y2="-45"><stop offset="0.35" stop-color="#ffffff"/><stop offset="0.75" stop-color="#4c1d95"/></linearGradient>
+<linearGradient id="year-arrow" gradientUnits="userSpaceOnUse" x1="300" y1="0" x2="388" y2="0"><stop offset="0.3" stop-color="#ffffff"/><stop offset="0.7" stop-color="#14284a"/></linearGradient>
+<marker id="arrow-turn" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0,0 L10,5 L0,10 Z" fill="#ffffff"/></marker>
+</defs>
+<polygon id="triangle-2026" points="270,0 0,0 0,1350 810,1350" fill="url(#night)"/>
+<polygon id="triangle-2027" points="270,0 1080,0 1080,1350 810,1350" fill="url(#new-year)"/>
+<rect id="concrete-grain" width="1080" height="1350" filter="url(#grain)"/>
+<g id="dancing-couple" opacity="0.9"><g id="man-dancing" transform="translate(690,58) scale(3)"><circle cx="33.9688" cy="8.0938" r="3" fill="none" stroke="#14284a" stroke-miterlimit="10" stroke-width="2"/> <path fill="none" stroke="#14284a" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M12.875,12l4.6963,4.6006c0.7861,0.7695,2.3115,1.2231,3.3896,1.0073l6.0782-1.2158c1.0781-0.2158,2.8584-0.4609,3.955-0.5454 l9.0118-0.6934c1.0966-0.0845,2.8808,0.003,3.9638,0.1944L59,18"/> <path fill="none" stroke="#14284a" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M29,20c0,0,0.4502,0.4502,1,1c0.5498,0.5498,1.1758,1.8823,1.3926,2.9609l1.2148,6.0782c0.2168,1.0781,0.0381,2.788-0.3945,3.7988 l-4.4258,10.3242c-0.4326,1.0108-0.5019,2.6914-0.1543,3.7354l2.7344,8.205C30.7148,57.1465,31.6748,58,32.5,58 c0.8252,0,1.3389-0.8857,1.1426-1.9678l-1.2852-7.0644c-0.1963-1.0821,0.0801-2.7549,0.6133-3.7158l3.0576-5.504 C36.5625,38.7871,37.4492,38,38,38c0.5498,0,1,0.9004,1,2v9c0,1.0996-0.0342,2.8994-0.0752,3.999l-0.4492,12.002 C38.4346,66.1006,39.1426,67,40.0508,67c0.9072,0,1.7705-0.8916,1.918-1.9824l1.7626-13.0352 c0.1475-1.0908,0.3331-2.8799,0.4112-3.9775l0.7148-10.0098c0.0781-1.0976-0.0136-2.8818-0.2051-3.9648L42,19"/></g><g id="woman-dancing" transform="translate(800,58) scale(3)"><circle cx="33.9193" cy="9.8664" r="2.8598" fill="none" stroke="#14284a" stroke-miterlimit="10" stroke-width="2"/> <path fill="none" stroke="#14284a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M42.4987,33.8888,32.68,37.6065c-.9532.3813-2.5738.858-3.6224,1.144L14.7585,42.5636a1.8051,1.8051,0,0,1-2.2878-.9533c-.286-.7626.286-1.7159,1.3346-2.1925l10.7719-4.3851a22.5882,22.5882,0,0,0,3.3365-1.8112l6.3869-4.3851c.8579-.5719,2.1925-1.62,2.86-2.1925a3.2033,3.2033,0,0,0,.6673-2.9551l-.286-.858a6.0828,6.0828,0,0,0-1.62-2.3831,6.8574,6.8574,0,0,1-.9533-.572"/> <path fill="none" stroke="#14284a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M38.6856,35.5093l2.0972,10.2c.1907,1.0486.4767,2.7645.572,3.8131l.7626,10.772c.0953,1.0486.7626,1.9065,1.5253,1.9065a1.81,1.81,0,0,0,1.5252-1.9065l.9533-12.3925c.0953-1.0486.0953-2.7645.0953-3.8131V33.6028c0-1.0486-.0953-2.7645-.0953-3.8131l-.6673-9.5327a6.6691,6.6691,0,0,0-1.43-3.2411l-2.4785-2.5738"/> <path fill="none" stroke="#14284a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M55.5585,6.9112l-5.72,3.7178a22.0593,22.0593,0,0,1-3.3364,1.7159l-3.5271,1.3345c-.9533.3813-2.5739.9533-3.6225,1.2393l-2.5738.7626a14.1834,14.1834,0,0,0-3.4318,1.6206l-2.6691,1.9065a22.0512,22.0512,0,0,1-3.3365,1.7159L18.667,24.07"/> <path fill="none" stroke="#14284a" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M29.9217,9.5206s-.6578-.0243-.8721.3876c-.2526.4839-.0105,1.7943-.25,2.5063a3.3636,3.3636,0,0,1-1.2931,1.7449"/></g></g>
+<g id="year-row" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="88" font-weight="700">
+<text x="282" y="215" text-anchor="end" fill="#c4a7ff">2026</text>
+<line x1="300" y1="184" x2="374" y2="184" stroke="url(#year-arrow)" stroke-width="9"/>
+<path d="M370,167 L394,184 L370,201 Z" fill="#14284a"/>
+<text x="410" y="215" fill="#14284a">2027</text>
+</g>
+<g id="dance-floor" transform="translate(476.6,703.7) rotate(83.07) scale(1.25)">
+<g id="his-feet">
+<g transform="translate(-205,262) rotate(6)" fill="none" stroke="#c4a7ff" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.6"><path d="M-18,-34 C20,-45 70,-47 98,-32 C123,-18 123,18 98,32 C70,47 20,45 -18,34 C-8,16 -8,-16 -18,-34 Z"/><rect x="-106" y="-29" width="62" height="58" rx="11"/></g>
+<g transform="translate(-150,-118) rotate(-6)" fill="#7C3AED" fill-opacity="0.55" stroke="#4c1d95" stroke-width="5" stroke-linejoin="round"><path d="M-18,-34 C20,-45 70,-47 98,-32 C123,-18 123,18 98,32 C70,47 20,45 -18,34 C-8,16 -8,-16 -18,-34 Z"/><rect x="-106" y="-29" width="62" height="58" rx="11"/></g>
+<g transform="translate(-170,88) rotate(8)" fill="#7C3AED" fill-opacity="0.3" stroke="#c4a7ff" stroke-width="5" stroke-linejoin="round"><path d="M-18,-34 C20,-45 70,-47 98,-32 C123,-18 123,18 98,32 C70,47 20,45 -18,34 C-8,16 -8,-16 -18,-34 Z"/><rect x="-106" y="-29" width="62" height="58" rx="11"/></g>
+</g>
+<g id="her-feet">
+<g transform="translate(150,2) rotate(186)" fill="#7C3AED" fill-opacity="0.3" stroke="#c4a7ff" stroke-width="5" stroke-linejoin="round"><path d="M-8,-27 C30,-37 82,-33 110,-11 C120,-3 120,3 110,11 C82,33 30,37 -8,27 C0,12 0,-12 -8,-27 Z"/><ellipse cx="-100" cy="0" rx="10" ry="12"/></g>
+<g transform="translate(170,-203) rotate(172)" fill="#7C3AED" fill-opacity="0.55" stroke="#4c1d95" stroke-width="5" stroke-linejoin="round"><path d="M-8,-27 C30,-37 82,-33 110,-11 C120,-3 120,3 110,11 C82,33 30,37 -8,27 C0,12 0,-12 -8,-27 Z"/><ellipse cx="-100" cy="0" rx="10" ry="12"/></g>
+<g transform="translate(195,-300) rotate(186)" fill="none" stroke="#4c1d95" stroke-width="4" stroke-dasharray="2 9" stroke-linecap="round" opacity="0.6"><path d="M-8,-27 C30,-37 82,-33 110,-11 C120,-3 120,3 110,11 C82,33 30,37 -8,27 C0,12 0,-12 -8,-27 Z"/><ellipse cx="-100" cy="0" rx="10" ry="12"/></g>
+</g>
+<g id="step-annotations">
+<path d="M-238,228 Q-189.3,194.0 -218,142" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round" marker-end="url(#arrow-light)"/>
+<path d="M274,-237 Q292.1,-246.3 287,-266" fill="none" stroke="#4c1d95" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round" marker-end="url(#arrow-dark)"/>
+<path d="M-70,235 Q57.1,119.0 5,-45" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="1 11" stroke-linecap="round" marker-end="url(#arrow-turn)"/>
+</g>
+</g>
+<g id="caption" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="44" font-weight="700">
+<text x="717" y="1175" text-anchor="end" fill="#ffffff">When half of you is already in</text>
+<text x="749" y="1175" fill="#14284a">2027</text>
+</g>
+<text id="web-address" x="420" y="1255" text-anchor="middle" font-family="'Atkinson Hyperlegible Next', 'Helvetica Neue', Arial, sans-serif" font-size="32" font-weight="700" fill="#c4a7ff">thesolentmetropolitan.com/culture/dance</text>
+</svg>
